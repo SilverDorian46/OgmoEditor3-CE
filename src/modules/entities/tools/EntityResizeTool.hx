@@ -21,7 +21,7 @@ class EntityResizeTool extends EntityTool
 		var drawStart = EDITOR.levelToGlobal(start, level);
 		var drawLast = EDITOR.levelToGlobal(lastPos, level);
 
-		EDITOR.overlay.drawLine(drawStart, mousePos, Color.white);
+		EDITOR.overlay.drawLine(drawStart, EDITOR.levelToGlobal(mousePos, level), Color.white);
 		EDITOR.overlay.drawLineNode(drawStart, 10 / EDITOR.zoom, Color.green);
 		if (canResizeX) EDITOR.overlay.drawLine(drawStart, new Vector(drawLast.x, drawStart.y), Color.green);
 		if (canResizeY) EDITOR.overlay.drawLine(drawStart, new Vector(drawStart.x, drawLast.y), Color.green);
