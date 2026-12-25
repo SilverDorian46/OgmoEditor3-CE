@@ -607,6 +607,7 @@ class ProjectEntitiesPanel extends ProjectEditorPanel
 				nodeDisplays.set('1', 'Circuit');
 				nodeDisplays.set('2', 'Fan');
 				nodeDisplays.set('3', 'None');
+				nodeDisplays.set('4', 'Circle');
 
 				entityNodeDisplay = Fields.createOptions(nodeDisplays);
 				entityNodeDisplay.val(entity.nodeDisplay.string());

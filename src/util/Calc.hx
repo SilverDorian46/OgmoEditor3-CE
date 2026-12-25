@@ -176,4 +176,14 @@ class Calc
 	{
 		return maxInt(minInt(num, max), min);
 	}
+
+	public static function dist(aX:Float, aY:Float, bX:Float, bY:Float):Float
+	{
+		return Math.sqrt((aX - bX) * (aX - bX) + (aY - bY) * (aY - bY));
+	}
+
+	public static function sqrDist(aX:Float, aY:Float, bX:Float, bY:Float):Float
+	{
+		return (aX - bX) * (aX - bX) + (aY - bY) * (aY - bY);
+	}
 }

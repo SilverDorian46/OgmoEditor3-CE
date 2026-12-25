@@ -19,4 +19,5 @@ abstract NodeDisplayModes (Int) from Int to Int
 	var CIRCUIT;
 	var FAN;
 	var NONE;
+	var CIRCLE;
 }

@@ -458,6 +458,8 @@ class Entity
 				if (nodes.length > 1) EDITOR.draw.drawLineQuads(new Vector(offx + prev.x, offy + prev.y), new Vector(offx + position.x, offy + position.y), Color.white, zoom);
 			case NodeDisplayModes.FAN:
 				for (node in nodes) EDITOR.draw.drawLineQuads(new Vector(offx + position.x, offy + position.y), new Vector(offx + node.x, offy + node.y), Color.white, EDITOR.camera.a);
+			case NodeDisplayModes.CIRCLE:
+				for (node in nodes) EDITOR.draw.drawLineNode(new Vector(offx + node.x, offy + node.y), Calc.dist(position.x, position.y, node.x, node.y), Color.white);
 			default:
 		}
 	}
